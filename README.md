@@ -107,7 +107,7 @@ Freebuff Code Agent, Codex CLI, LM Studio, Ollama, Visual Studio Code und weiter
 ### Mitternacht
 
 <p align="center">
-  <a href="https://agutroil.github.io/Mitternacht/">
+  <a href="https://agutroil.github.io/Mitternacht/" aria-label="Mitternacht-Projektbereich öffnen">
     <img src="https://agutroil.github.io/assets/mitternacht-banner.svg" width="100%" alt="Mitternacht – Projektbanner">
   </a>
 </p>
@@ -116,11 +116,15 @@ Freebuff Code Agent, Codex CLI, LM Studio, Ollama, Visual Studio Code und weiter
 
 Ein eigenständiger Projektbereich, der Schritt für Schritt aufgebaut wird. Die öffentliche Präsentation bleibt bewusst zurückhaltend und zeigt den Projektbereich ohne vorweggenommene Inhalte.
 
-[Projektbereich öffnen](https://agutroil.github.io/Mitternacht/)
-
 ### Persönliche Website
 
-[agutroil.github.io](https://agutroil.github.io/)
+<p align="center">
+  <a href="https://agutroil.github.io/" aria-label="Persönliche Website Agutroil öffnen">
+    <img src="https://agutroil.github.io/assets/agutroil-banner.svg" width="100%" alt="Agutroil – persönliche Website">
+  </a>
+</p>
+
+Meine persönliche Website mit Informationen zu mir, meinen Technologien und Projekten.
 
 ---
 
