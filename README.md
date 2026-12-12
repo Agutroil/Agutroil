@@ -41,50 +41,74 @@ Ich begleite Projekte vom Konzept über die Implementierung bis zu Tests, Qualit
 
 ## Technologien & Tech Stack
 
-Die Übersicht ist – wie auf meiner Website – nach Entwicklungsbereichen gegliedert.
+Die Übersicht ist – wie auf meiner Website – nach Entwicklungsbereichen gegliedert. Jeder Bereich kombiniert ein eigenes Themenmotiv mit den passenden Technologie-Logos und einer vollständigen Übersicht der verwendeten Werkzeuge.
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 01 · Programmiersprachen & Webstandards
-C++, TypeScript, JavaScript, HTML5, CSS3, SCSS / Sass, PHP, SQL, Python, GDScript, Bash / Shell.
+<h3>01 · Programmiersprachen & Webstandards</h3>
+<img src="https://agutroil.github.io/assets/stack/01-languages.svg" width="100%" alt="Codefenster mit Programmierklammern und Syntaxzeilen">
+<p><img src="https://skillicons.dev/icons?i=cpp,ts,js,html,css,sass,php,py,bash&perline=6&theme=dark" alt="C++, TypeScript, JavaScript, HTML, CSS, Sass, PHP, Python und Bash"></p>
+<p>C++, TypeScript, JavaScript, HTML5, CSS3, SCSS / Sass, PHP, SQL, Python, GDScript, Bash / Shell.</p>
 
-### 02 · Frontend & Webentwicklung
-React, Next.js 16, Angular, Tailwind CSS, Vite, Responsive Web Design, WordPress Full Site Editing (FSE), HTML5, CSS3, SCSS.
+<h3>02 · Frontend & Webentwicklung</h3>
+<img src="https://agutroil.github.io/assets/stack/02-frontend.svg" width="100%" alt="Browserfenster mit modularer Weboberfläche und UI-Komponenten">
+<p><img src="https://skillicons.dev/icons?i=react,nextjs,angular,tailwind,vite,wordpress&perline=6&theme=dark" alt="React, Next.js, Angular, Tailwind CSS, Vite und WordPress"></p>
+<p>React, Next.js 16, Angular, Tailwind CSS, Vite, Responsive Web Design, WordPress FSE, HTML5, CSS3, SCSS.</p>
 
-### 03 · Backend & Echtzeitkommunikation
-Node.js, Auth.js v5, WebSockets, Push-Notifications, REST-Architekturen, Echtzeit-Multiplayer, Client-Server-Architekturen, serverseitige Datenverarbeitung.
+<h3>03 · Backend & Echtzeitkommunikation</h3>
+<img src="https://agutroil.github.io/assets/stack/03-backend.svg" width="100%" alt="Serverknoten und verbundene Echtzeit-Datenverbindungen">
+<p><img src="https://skillicons.dev/icons?i=nodejs,ts,js&perline=6&theme=dark" alt="Node.js, TypeScript und JavaScript"></p>
+<p>Node.js, Auth.js v5, WebSockets, Push-Notifications, REST-Architekturen, Echtzeit-Multiplayer, Client-Server, Serverseitige Verarbeitung.</p>
 
-### 04 · Mobile Entwicklung
-Android, Android Studio, Capacitor, Progressive Web Applications (PWA), plattformübergreifende App-Entwicklung.
+<h3>04 · Mobile Entwicklung</h3>
+<img src="https://agutroil.github.io/assets/stack/04-mobile.svg" width="100%" alt="Smartphone mit App-Kacheln und mobiler Oberfläche">
+<p><img src="https://skillicons.dev/icons?i=androidstudio&perline=6&theme=dark" alt="Android Studio"></p>
+<p>Android, Android Studio, Capacitor, Progressive Web Apps, PWA, Cross-Platform Apps.</p>
 
-### 05 · Game Development & 3D
-Godot Engine 4.x, GDScript, C++, Godot GL Compatibility Renderer, 2D- und 3D-Spielentwicklung, MMORPG- und Multiplayer-Netzwerkarchitekturen, Dedicated Server, Spielstände und Persistenz, NPC- und Gegner-KI, Quest- und Inventarsysteme, Game-Asset-Pipelines.
+<h3>05 · Game Development & 3D</h3>
+<img src="https://agutroil.github.io/assets/stack/05-gamedev.svg" width="100%" alt="Drahtgitter-Würfel und Gamepad als Symbole für 2D- und 3D-Spiele">
+<p><img src="https://skillicons.dev/icons?i=godot,cpp&perline=6&theme=dark" alt="Godot Engine und C++"></p>
+<p>Godot Engine 4.x, GDScript, C++, GL Compatibility Renderer, 2D- & 3D-Spiele, MMORPG-Architekturen, Multiplayer-Netzwerke, Dedicated Server, Savegames & Persistenz, NPC- & Gegner-KI, Quests & Inventare, Game-Asset-Pipelines.</p>
 
-### 06 · Datenbanken & ORM
-MySQL 8.0, Prisma ORM 7, PGlite, SQL, relationale Datenbankarchitekturen, Datenbankmigrationen, Datenmodellierung, serverseitige Datenpersistenz.
+<h3>06 · Datenbanken & ORM</h3>
+<img src="https://agutroil.github.io/assets/stack/06-databases.svg" width="100%" alt="Relationale Datenbankspeicher mit verbundenen Datenebenen">
+<p><img src="https://skillicons.dev/icons?i=mysql,prisma&perline=6&theme=dark" alt="MySQL und Prisma ORM"></p>
+<p>MySQL 8.0, Prisma ORM 7, PGlite, SQL, Relationale Datenbanken, Datenbankmigrationen, Datenmodellierung, Server-Persistenz.</p>
 
 </td>
 <td width="50%" valign="top">
 
-### 07 · Testing, Qualitätssicherung & CI/CD
-TypeScript Compiler (tsc), ESLint, Vitest, Playwright, automatisierte Tests, Godot Smoke Tests, Regressionstests, Performance-Tests, CI/CD, GitHub Actions, automatisierte Builds und Validierung.
+<h3>07 · Testing, Qualitätssicherung & CI/CD</h3>
+<img src="https://agutroil.github.io/assets/stack/07-testing.svg" width="100%" alt="Testcheckliste mit Häkchen und Prüflupe">
+<p><img src="https://skillicons.dev/icons?i=vitest,githubactions&perline=6&theme=dark" alt="Vitest und GitHub Actions"></p>
+<p>TypeScript Compiler (tsc), ESLint, Vitest, Playwright, Automatisierte Tests, Godot Smoke Tests, Regressionstests, Performance-Tests, CI/CD, GitHub Actions, Build- & Validierungsprozesse.</p>
 
-### 08 · Server, Betriebssysteme & Infrastruktur
-Debian 13, Ubuntu Server, Linux, Linux VPS, Dedicated Server, Windows 11, SSH, Ed25519 SSH-Authentifizierung, Serveradministration, Linux-Kommandozeile, GitHub Pages, Server- und Deployment-Konfiguration.
+<h3>08 · Server, Betriebssysteme & Infrastruktur</h3>
+<img src="https://agutroil.github.io/assets/stack/08-infrastructure.svg" width="100%" alt="Serverracks und Linux-Terminal als Infrastrukturmotiv">
+<p><img src="https://skillicons.dev/icons?i=debian,ubuntu,linux,windows&perline=6&theme=dark" alt="Debian, Ubuntu, Linux und Windows"></p>
+<p>Debian 13, Ubuntu Server, Linux, Linux VPS, Dedicated Server, Windows 11, SSH, Ed25519 SSH, Serveradministration, Linux CLI, GitHub Pages, Deployment.</p>
 
-### 09 · Sicherheit & Authentifizierung
-Ed25519, SSH Public-Key Authentication, HMAC, HMAC/Ed25519 WORM-Audit-Chains, Auth.js v5, sichere Authentifizierungsarchitekturen, Audit-Logging, Integritätsprüfung, kryptografische Signaturen.
+<h3>09 · Sicherheit & Authentifizierung</h3>
+<img src="https://agutroil.github.io/assets/stack/09-security.svg" width="100%" alt="Schutzschild mit Schloss als Symbol für Kryptografie und Zugriffsschutz">
+<p><img src="https://skillicons.dev/icons?i=linux,github&perline=6&theme=dark" alt="Linux und GitHub als Plattform- und Sicherheitsumfeld"></p>
+<p>Ed25519, SSH Public-Key Auth, HMAC, HMAC/Ed25519 WORM-Audit-Chains, Auth.js v5, Sichere Authentifizierung, Audit-Logging, Integritätsprüfung, Kryptografische Signaturen.</p>
 
-### 10 · Versionsverwaltung & Entwicklungsplattformen
-Git, GitHub, GitHub Actions, GitHub Pages, Pull Requests, Branching-Strategien, Code Reviews, Release- und Build-Management.
+<h3>10 · Versionsverwaltung & Entwicklungsplattformen</h3>
+<img src="https://agutroil.github.io/assets/stack/10-version-control.svg" width="100%" alt="Verzweigter Git-Commit-Verlauf mit zusammenlaufenden Branches">
+<p><img src="https://skillicons.dev/icons?i=git,github,githubactions&perline=6&theme=dark" alt="Git, GitHub und GitHub Actions"></p>
+<p>Git, GitHub, GitHub Actions, GitHub Pages, Pull Requests, Branching-Strategien, Code Reviews, Release-Management, Build-Management.</p>
 
-### 11 · Datenformate & Konfiguration
-JSON, YAML, Markdown, XML, Umgebungsvariablen, Konfigurationsdateien, strukturierte Spieldaten, Datenbank-Exporte.
+<h3>11 · Datenformate & Konfiguration</h3>
+<img src="https://agutroil.github.io/assets/stack/11-formats.svg" width="100%" alt="Strukturierte Dateien und Code-Symbole für Datenformate">
+<p><img src="https://skillicons.dev/icons?i=md&perline=6&theme=dark" alt="Markdown"></p>
+<p>JSON, YAML, Markdown, XML, Umgebungsvariablen, Konfigurationsdateien, Spieldaten, Datenbank-Exporte.</p>
 
-### 12 · Entwicklungswerkzeuge & lokale KI
-Freebuff Code Agent, Codex CLI, LM Studio, Ollama, Visual Studio Code und weitere Code-Editoren, AppImage, Flatpak.
+<h3>12 · Entwicklungswerkzeuge & lokale KI</h3>
+<img src="https://agutroil.github.io/assets/stack/12-ai-tools.svg" width="100%" alt="Mikrochip und vernetzte Knoten als Symbol für lokale KI-Werkzeuge">
+<p><img src="https://skillicons.dev/icons?i=vscode,py&perline=6&theme=dark" alt="Visual Studio Code und Python"></p>
+<p>Freebuff Code Agent, Codex CLI, LM Studio, Ollama, Visual Studio Code, Code-Editoren, AppImage, Flatpak.</p>
 
 </td>
 </tr>
