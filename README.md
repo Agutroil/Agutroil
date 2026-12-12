@@ -1,10 +1,8 @@
 <div align="center">
 
-<img src="https://agutroil.github.io/assets/anton-deister-profile.webp" alt="Porträtfoto von Anton Deister" width="180">
-
 # Anton Deister · Agutroil
 
-**Softwareentwickler · Linux · Web Development · Game Development**
+**Softwareentwicklung · Linux · Web Development · Game Development**
 
 *Code · Create · Improve*
 
@@ -17,69 +15,138 @@
 
 ## Über mich
 
+<img align="right" width="132" src="https://avatars.githubusercontent.com/u/206203452?v=4" alt="GitHub-Profilbild von Anton Deister">
+
 Hallo! Ich bin **Anton Deister**, online bekannt als **Agutroil**.
 
-Ich entwickle Software und digitale Projekte mit einer Mischung aus technischer Neugier, Kreativität und strukturiertem Arbeiten. Mich interessieren besonders systemnahe Programmierung, Webentwicklung, Game Development, Linux und gut wartbare Software.
+Ich entwickle vielseitige digitale Projekte – von Webanwendungen und individuellen Websites über mobile Apps bis hin zu 2D-/3D-Spielen und vernetzten Multiplayer-Systemen. Mein Schwerpunkt liegt auf sauberer Architektur, wartbarem Code, strukturierten Entwicklungsprozessen und zuverlässigen Ergebnissen.
 
-Ich arbeite gerne vom ersten Konzept bis zur fertigen Umsetzung: Architektur planen, Funktionen entwickeln, Tests ausführen, Fehler beheben und Projekte kontinuierlich verbessern. Dabei achte ich auf verständlichen Code, klare Strukturen und ressourcenschonende Lösungen.
+Ich begleite Projekte vom Konzept über die Implementierung bis zu Tests, Qualitätssicherung, Deployment und kontinuierlicher Verbesserung. Dabei verbinde ich kreative Ideen mit technischer Sorgfalt und berücksichtige auch die Performance auf weniger leistungsstarker Hardware.
+
+<br clear="right">
 
 ## Technologien & Tech Stack
 
-### Programmiersprachen
+Die folgende Übersicht zeigt die Technologien, Werkzeuge und technischen Bereiche, mit denen ich in meinen Projekten arbeite.
 
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![GDScript](https://img.shields.io/badge/GDScript-355570?style=for-the-badge&logo=godotengine&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=222222)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+### 1. Programmiersprachen & Webstandards
 
-### Web & Content Management
+- C++, TypeScript, JavaScript
+- HTML5, CSS3, SCSS / Sass
+- PHP, SQL, Python, GDScript
+- Bash / Shell
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
+### 2. Frontend & Webentwicklung
 
-### Game & App Development
+- React, Next.js 16, Angular
+- Tailwind CSS, Vite
+- Responsive Web Design
+- WordPress Full Site Editing (FSE)
 
-![Godot Engine](https://img.shields.io/badge/Godot_Engine-478CBF?style=for-the-badge&logo=godotengine&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=222222)
+### 3. Backend & Echtzeitkommunikation
 
-### Systeme & Entwicklungsumgebungen
+- Node.js, Auth.js v5
+- WebSockets, Push-Notifications
+- REST-basierte Webarchitekturen
+- Echtzeit-Multiplayer-Kommunikation
+- Client-Server-Architekturen und serverseitige Datenverarbeitung
 
-![Debian](https://img.shields.io/badge/Debian-A81D33?style=for-the-badge&logo=debian&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-222222?style=for-the-badge&logo=linux&logoColor=FCC624)
-![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
+### 4. Mobile Entwicklung
 
-### Tools, Qualität & Daten
+- Android, Android Studio
+- Capacitor
+- Progressive Web Applications (PWA)
+- Plattformübergreifende App-Entwicklung
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
-![JSON](https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white)
-![YAML](https://img.shields.io/badge/YAML-CB171E?style=for-the-badge&logo=yaml&logoColor=white)
+### 5. Game Development & 3D-Technologien
+
+- Godot Engine 4.x, GDScript, C++
+- Godot GL Compatibility Renderer
+- 2D- und 3D-Spielentwicklung
+- MMORPG- und Multiplayer-Netzwerkarchitekturen
+- Dedicated-Server-Architekturen
+- Spielstände und Persistenzsysteme
+- NPC- und Gegner-KI
+- Quest- und Inventarsysteme
+- Game-Asset-Pipelines
+
+### 6. Datenbanken & ORM
+
+- MySQL 8.0, Prisma ORM 7, PGlite, SQL
+- Relationale Datenbankarchitekturen
+- Datenbankmigrationen und Datenmodellierung
+- Serverseitige Datenpersistenz
+
+### 7. Testing, Qualitätssicherung & CI/CD
+
+- TypeScript Compiler (tsc), ESLint
+- Vitest, Playwright
+- Automatisierte Tests und Godot Smoke Tests
+- Regressionstests und Performance-Tests
+- CI/CD-Pipelines und GitHub Actions
+- Automatisierte Build- und Validierungsprozesse
+
+### 8. Server, Betriebssysteme & Infrastruktur
+
+- Debian 13, Ubuntu Server, Linux
+- Linux VPS und Dedicated Server
+- Windows 11
+- SSH und Ed25519 SSH Authentication
+- Serveradministration und Linux-Kommandozeile
+- GitHub Pages sowie Server- und Deployment-Konfiguration
+
+### 9. Sicherheit & Authentifizierung
+
+- Ed25519 und SSH Public-Key Authentication
+- HMAC
+- HMAC/Ed25519 WORM-Audit-Chains
+- Auth.js v5 und sichere Authentifizierungsarchitekturen
+- Audit-Logging und Integritätsprüfung
+- Kryptografische Signaturen
+
+### 10. Versionsverwaltung & Entwicklungsplattformen
+
+- Git, GitHub
+- GitHub Actions und GitHub Pages
+- Pull Requests und Branching-Strategien
+- Code Reviews
+- Release- und Build-Management
+
+### 11. Datenformate & Konfiguration
+
+- JSON, YAML, Markdown, XML
+- Umgebungsvariablen und Konfigurationsdateien
+- Strukturierte Spieldaten und Datenbank-Exporte
+
+### 12. Entwicklungswerkzeuge & lokale KI
+
+- Freebuff Code Agent
+- Codex CLI
+- LM Studio, Ollama
+- Visual Studio Code und weitere Code-Editoren
+- AppImage, Flatpak
 
 ## Arbeitsweise
 
-| Schritt | Fokus |
+| Phase | Schwerpunkt |
 | --- | --- |
-| **01 · Planen** | Anforderungen verstehen, Ziele definieren und Aufgaben sinnvoll strukturieren. |
-| **02 · Entwickeln** | Modularen, lesbaren Code schreiben und auf eine klare Architektur achten. |
-| **03 · Prüfen** | Tests, Builds und Qualitätschecks regelmäßig ausführen. |
-| **04 · Verbessern** | Feedback einarbeiten, dokumentieren und Änderungen sauber versionieren. |
+| **01 · Planen** | Anforderungen verstehen, Ziele definieren und Aufgaben strukturieren. |
+| **02 · Architektur** | Systeme modular, nachvollziehbar und wartbar aufbauen. |
+| **03 · Entwickeln** | Funktionen implementieren und auf klare Codequalität achten. |
+| **04 · Prüfen** | Tests, Builds, Regressionen und Performance kontrollieren. |
+| **05 · Verbessern** | Feedback einarbeiten, dokumentieren und sauber versionieren. |
 
-## Projektbereich
+## Ausgewählte Projektbereiche
 
-### MITTERNACHT
+### Nythara
 
-Ein eigener Projektbereich mit einer bewusst zurückhaltenden öffentlichen Präsentation.
+Ein umfangreiches Game-Development-Projekt mit Godot, persistenter Spielwelt und Multiplayer-Technologien.
 
-**Projektstart:** 12. Dezember 2026 · 00:00 Uhr
+[Projektwebsite](https://agutroil.github.io/Nythara/) · [Datenbankübersicht](https://agutroil.github.io/Nythara/database/) · [GitHub-Repository](https://github.com/Agutroil/Nythara)
 
-[MITTERNACHT öffnen](https://agutroil.github.io/Mitternacht/) · [Persönliche Website](https://agutroil.github.io/)
+### Persönliche Website
+
+[agutroil.github.io](https://agutroil.github.io/)
 
 ---
 
