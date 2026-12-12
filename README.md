@@ -120,35 +120,11 @@ Die Übersicht ist – wie auf meiner Website – nach Entwicklungsbereichen geg
 
 | Phase | Schwerpunkt |
 | --- | --- |
-| **01 · Planen** | Anforderungen verstehen, Ziele definieren und Aufgaben strukturieren. |
-| **02 · Architektur** | Systeme modular, nachvollziehbar und wartbar aufbauen. |
-| **03 · Entwickeln** | Funktionen implementieren und auf klare Codequalität achten. |
-| **04 · Prüfen** | Tests, Builds, Regressionen und Performance kontrollieren. |
-| **05 · Verbessern** | Feedback einarbeiten, dokumentieren und sauber versionieren. |
-
-## Ausgewählte Projektbereiche
-
-### Mitternacht
-
-<p align="center">
-  <a href="https://agutroil.github.io/Mitternacht/" aria-label="Mitternacht-Projektbereich öffnen">
-    <img src="https://agutroil.github.io/assets/mitternacht-banner.svg" width="100%" alt="Mitternacht – Projektbanner">
-  </a>
-</p>
-
-**Arbeitsstart:** 12. Dezember 2026
-
-Ein eigenständiger Projektbereich, der Schritt für Schritt aufgebaut wird. Die öffentliche Präsentation bleibt bewusst zurückhaltend und zeigt den Projektbereich ohne vorweggenommene Inhalte.
-
-### Persönliche Website
-
-<p align="center">
-  <a href="https://agutroil.github.io/" aria-label="Persönliche Website Agutroil öffnen">
-    <img src="https://agutroil.github.io/assets/agutroil-banner.svg" width="100%" alt="Agutroil – persönliche Website">
-  </a>
-</p>
-
-Meine persönliche Website mit Informationen zu mir, meinen Technologien und Projekten.
+| 🧭 **01 · Planen** | Anforderungen verstehen, Ziele definieren und Aufgaben strukturieren. |
+| 🧩 **02 · Architektur** | Systeme modular, nachvollziehbar und wartbar aufbauen. |
+| 💻 **03 · Entwickeln** | Funktionen implementieren und auf klare Codequalität achten. |
+| ✓ **04 · Prüfen** | Tests, Builds, Regressionen und Performance kontrollieren. |
+| ↗ **05 · Verbessern** | Feedback einarbeiten, dokumentieren und sauber versionieren. |
 
 ---
 
