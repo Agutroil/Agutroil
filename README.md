@@ -1,10 +1,12 @@
 <div align="center">
 
-# Anton Deister · Agutroil
+# Anton Deister
 
-**Softwareentwicklung · Linux · Web Development · Game Development**
+### AGUTROIL
 
-*Code · Create · Improve*
+**Softwareentwicklung · Web & Apps · Game Development**
+
+*Code. Linux. Magic.*
 
 [![Persönliche Website](https://img.shields.io/badge/Website-agutroil.github.io-172b45?style=for-the-badge&logo=googlechrome&logoColor=white)](https://agutroil.github.io/)
 [![GitHub](https://img.shields.io/badge/GitHub-Agutroil-181717?style=for-the-badge&logo=github)](https://github.com/Agutroil)
@@ -138,8 +140,10 @@ Hier findest du die Technologien und Werkzeuge, mit denen ich arbeite – übers
 
 <div align="center">
 
-**Anton Deister · Agutroil**
+### Anton Deister
 
-*Code · Create · Improve*
+**AGUTROIL**
+
+*Code. Linux. Magic.*
 
 </div>
