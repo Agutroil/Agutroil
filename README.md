@@ -104,11 +104,19 @@ Freebuff Code Agent, Codex CLI, LM Studio, Ollama, Visual Studio Code und weiter
 
 ## Ausgewählte Projektbereiche
 
-### Nythara
+### Mitternacht
 
-Ein umfangreiches Game-Development-Projekt mit Godot, persistenter Spielwelt und Multiplayer-Technologien.
+<p align="center">
+  <a href="https://agutroil.github.io/Mitternacht/">
+    <img src="https://agutroil.github.io/assets/mitternacht-banner.svg" width="100%" alt="Mitternacht – Projektbanner">
+  </a>
+</p>
 
-[Projektwebsite](https://agutroil.github.io/Nythara/) · [Datenbankübersicht](https://agutroil.github.io/Nythara/database/) · [GitHub-Repository](https://github.com/Agutroil/Nythara)
+**Arbeitsstart:** 12. Dezember 2026
+
+Ein eigenständiger Projektbereich, der Schritt für Schritt aufgebaut wird. Die öffentliche Präsentation bleibt bewusst zurückhaltend und zeigt den Projektbereich ohne vorweggenommene Inhalte.
+
+[Projektbereich öffnen](https://agutroil.github.io/Mitternacht/)
 
 ### Persönliche Website
 
