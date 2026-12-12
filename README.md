@@ -15,7 +15,9 @@
 
 ## Über mich
 
-<img align="right" width="132" src="https://avatars.githubusercontent.com/u/206203452?v=4" alt="GitHub-Profilbild von Anton Deister">
+<table>
+<tr>
+<td width="72%" valign="top">
 
 Hallo! Ich bin **Anton Deister**, online bekannt als **Agutroil**.
 
@@ -23,108 +25,72 @@ Ich entwickle vielseitige digitale Projekte – von Webanwendungen und individue
 
 Ich begleite Projekte vom Konzept über die Implementierung bis zu Tests, Qualitätssicherung, Deployment und kontinuierlicher Verbesserung. Dabei verbinde ich kreative Ideen mit technischer Sorgfalt und berücksichtige auch die Performance auf weniger leistungsstarker Hardware.
 
-<br clear="right">
+</td>
+<td width="28%" align="center" valign="middle">
+
+<img width="190" src="https://agutroil.github.io/assets/anton-deister-profile.webp" alt="Porträtfoto von Anton Deister">
+
+**Anton Deister**  
+*Agutroil*
+
+</td>
+</tr>
+</table>
+
+---
 
 ## Technologien & Tech Stack
 
-Die folgende Übersicht zeigt die Technologien, Werkzeuge und technischen Bereiche, mit denen ich in meinen Projekten arbeite.
+Die Übersicht ist – wie auf meiner Website – nach Entwicklungsbereichen gegliedert.
 
-### 1. Programmiersprachen & Webstandards
+<table>
+<tr>
+<td width="50%" valign="top">
 
-- C++, TypeScript, JavaScript
-- HTML5, CSS3, SCSS / Sass
-- PHP, SQL, Python, GDScript
-- Bash / Shell
+### 01 · Programmiersprachen & Webstandards
+C++, TypeScript, JavaScript, HTML5, CSS3, SCSS / Sass, PHP, SQL, Python, GDScript, Bash / Shell.
 
-### 2. Frontend & Webentwicklung
+### 02 · Frontend & Webentwicklung
+React, Next.js 16, Angular, Tailwind CSS, Vite, Responsive Web Design, WordPress Full Site Editing (FSE), HTML5, CSS3, SCSS.
 
-- React, Next.js 16, Angular
-- Tailwind CSS, Vite
-- Responsive Web Design
-- WordPress Full Site Editing (FSE)
+### 03 · Backend & Echtzeitkommunikation
+Node.js, Auth.js v5, WebSockets, Push-Notifications, REST-Architekturen, Echtzeit-Multiplayer, Client-Server-Architekturen, serverseitige Datenverarbeitung.
 
-### 3. Backend & Echtzeitkommunikation
+### 04 · Mobile Entwicklung
+Android, Android Studio, Capacitor, Progressive Web Applications (PWA), plattformübergreifende App-Entwicklung.
 
-- Node.js, Auth.js v5
-- WebSockets, Push-Notifications
-- REST-basierte Webarchitekturen
-- Echtzeit-Multiplayer-Kommunikation
-- Client-Server-Architekturen und serverseitige Datenverarbeitung
+### 05 · Game Development & 3D
+Godot Engine 4.x, GDScript, C++, Godot GL Compatibility Renderer, 2D- und 3D-Spielentwicklung, MMORPG- und Multiplayer-Netzwerkarchitekturen, Dedicated Server, Spielstände und Persistenz, NPC- und Gegner-KI, Quest- und Inventarsysteme, Game-Asset-Pipelines.
 
-### 4. Mobile Entwicklung
+### 06 · Datenbanken & ORM
+MySQL 8.0, Prisma ORM 7, PGlite, SQL, relationale Datenbankarchitekturen, Datenbankmigrationen, Datenmodellierung, serverseitige Datenpersistenz.
 
-- Android, Android Studio
-- Capacitor
-- Progressive Web Applications (PWA)
-- Plattformübergreifende App-Entwicklung
+</td>
+<td width="50%" valign="top">
 
-### 5. Game Development & 3D-Technologien
+### 07 · Testing, Qualitätssicherung & CI/CD
+TypeScript Compiler (tsc), ESLint, Vitest, Playwright, automatisierte Tests, Godot Smoke Tests, Regressionstests, Performance-Tests, CI/CD, GitHub Actions, automatisierte Builds und Validierung.
 
-- Godot Engine 4.x, GDScript, C++
-- Godot GL Compatibility Renderer
-- 2D- und 3D-Spielentwicklung
-- MMORPG- und Multiplayer-Netzwerkarchitekturen
-- Dedicated-Server-Architekturen
-- Spielstände und Persistenzsysteme
-- NPC- und Gegner-KI
-- Quest- und Inventarsysteme
-- Game-Asset-Pipelines
+### 08 · Server, Betriebssysteme & Infrastruktur
+Debian 13, Ubuntu Server, Linux, Linux VPS, Dedicated Server, Windows 11, SSH, Ed25519 SSH-Authentifizierung, Serveradministration, Linux-Kommandozeile, GitHub Pages, Server- und Deployment-Konfiguration.
 
-### 6. Datenbanken & ORM
+### 09 · Sicherheit & Authentifizierung
+Ed25519, SSH Public-Key Authentication, HMAC, HMAC/Ed25519 WORM-Audit-Chains, Auth.js v5, sichere Authentifizierungsarchitekturen, Audit-Logging, Integritätsprüfung, kryptografische Signaturen.
 
-- MySQL 8.0, Prisma ORM 7, PGlite, SQL
-- Relationale Datenbankarchitekturen
-- Datenbankmigrationen und Datenmodellierung
-- Serverseitige Datenpersistenz
+### 10 · Versionsverwaltung & Entwicklungsplattformen
+Git, GitHub, GitHub Actions, GitHub Pages, Pull Requests, Branching-Strategien, Code Reviews, Release- und Build-Management.
 
-### 7. Testing, Qualitätssicherung & CI/CD
+### 11 · Datenformate & Konfiguration
+JSON, YAML, Markdown, XML, Umgebungsvariablen, Konfigurationsdateien, strukturierte Spieldaten, Datenbank-Exporte.
 
-- TypeScript Compiler (tsc), ESLint
-- Vitest, Playwright
-- Automatisierte Tests und Godot Smoke Tests
-- Regressionstests und Performance-Tests
-- CI/CD-Pipelines und GitHub Actions
-- Automatisierte Build- und Validierungsprozesse
+### 12 · Entwicklungswerkzeuge & lokale KI
+Freebuff Code Agent, Codex CLI, LM Studio, Ollama, Visual Studio Code und weitere Code-Editoren, AppImage, Flatpak.
 
-### 8. Server, Betriebssysteme & Infrastruktur
+</td>
+</tr>
+</table>
 
-- Debian 13, Ubuntu Server, Linux
-- Linux VPS und Dedicated Server
-- Windows 11
-- SSH und Ed25519 SSH Authentication
-- Serveradministration und Linux-Kommandozeile
-- GitHub Pages sowie Server- und Deployment-Konfiguration
-
-### 9. Sicherheit & Authentifizierung
-
-- Ed25519 und SSH Public-Key Authentication
-- HMAC
-- HMAC/Ed25519 WORM-Audit-Chains
-- Auth.js v5 und sichere Authentifizierungsarchitekturen
-- Audit-Logging und Integritätsprüfung
-- Kryptografische Signaturen
-
-### 10. Versionsverwaltung & Entwicklungsplattformen
-
-- Git, GitHub
-- GitHub Actions und GitHub Pages
-- Pull Requests und Branching-Strategien
-- Code Reviews
-- Release- und Build-Management
-
-### 11. Datenformate & Konfiguration
-
-- JSON, YAML, Markdown, XML
-- Umgebungsvariablen und Konfigurationsdateien
-- Strukturierte Spieldaten und Datenbank-Exporte
-
-### 12. Entwicklungswerkzeuge & lokale KI
-
-- Freebuff Code Agent
-- Codex CLI
-- LM Studio, Ollama
-- Visual Studio Code und weitere Code-Editoren
-- AppImage, Flatpak
+---
 
 ## Arbeitsweise
 
