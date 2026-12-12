@@ -62,8 +62,8 @@ Hier findest du die Technologien und Werkzeuge, mit denen ich arbeite – übers
 <hr>
 
 <h3>Backend & Echtzeitkommunikation</h3>
-<p align="left"><img src="https://skillicons.dev/icons?i=nodejs,ts,js&perline=6&theme=dark" alt="Node.js, TypeScript und JavaScript"></p>
-<p>Node.js, Auth.js v5, WebSockets, Push-Notifications, REST-Architekturen, Echtzeit-Multiplayer, Client-Server, Serverseitige Verarbeitung.</p>
+<p align="left"><img src="https://skillicons.dev/icons?i=nodejs,django,redis,ts,js&perline=6&theme=dark" alt="Node.js, Django, Redis, TypeScript und JavaScript"></p>
+<p>Node.js, Django, Django Channels, Redis, Auth.js v5, WebSockets, Push-Notifications, REST-Architekturen, Echtzeit-Multiplayer, Client-Server, serverseitige Verarbeitung.</p>
 
 <hr>
 
@@ -80,8 +80,8 @@ Hier findest du die Technologien und Werkzeuge, mit denen ich arbeite – übers
 <hr>
 
 <h3>Datenbanken & ORM</h3>
-<p align="left"><img src="https://skillicons.dev/icons?i=mysql,prisma&perline=6&theme=dark" alt="MySQL und Prisma ORM"></p>
-<p>MySQL 8.0, Prisma ORM 7, PGlite, SQL, Relationale Datenbanken, Datenbankmigrationen, Datenmodellierung, Server-Persistenz.</p>
+<p align="left"><img src="https://skillicons.dev/icons?i=mysql,prisma,redis&perline=6&theme=dark" alt="MySQL, Prisma ORM und Redis"></p>
+<p>MySQL 8.0, Prisma ORM 7, PGlite, Redis (In-Memory-Datastore & Cache), SQL, relationale Datenbanken, Datenbankmigrationen, Datenmodellierung, Server-Persistenz.</p>
 
 </td>
 <td width="50%" valign="top">
