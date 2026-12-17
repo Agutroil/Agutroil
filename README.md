@@ -1,15 +1,16 @@
-<h1 align="center"><img width="1080" src="./agutroil.svg" alt="Anton Deister · AGUTROIL — Code. Linux. Magic."></h1>
+<a name="profil"></a>
+<p align="center">
+  <img src="./agutroil-banner.webp" width="100%" alt="Anton Deister · AGUTROIL — Code. Linux. Magic.">
+</p>
 
-<div align="center">
+<p align="center"><strong>Softwareentwicklung · Web &amp; Apps · Game Development</strong></p>
 
-**Softwareentwicklung · Web & Apps · Game Development**
-
-[Über mich](#über-mich)　·　[KI im Entwicklungsprozess](#ki-im-entwicklungsprozess)　·　[Technologien](#technologien--tech-stack)　·　[Arbeitsweise](#arbeitsweise)
-
-[![Persönliche Website](https://img.shields.io/badge/Website-agutroil.github.io-62479B?style=for-the-badge&logo=googlechrome&logoColor=white)](https://agutroil.github.io/)
-[![GitHub](https://img.shields.io/badge/GitHub-Agutroil-181717?style=for-the-badge&logo=github)](https://github.com/Agutroil)
-
-</div>
+<p align="center">
+  <a href="#über-mich"><strong>Über&nbsp;mich</strong></a> &nbsp;✦&nbsp;
+  <a href="#ki-im-entwicklungsprozess"><strong>KI&nbsp;im&nbsp;Einsatz</strong></a> &nbsp;✦&nbsp;
+  <a href="#technologien--tech-stack"><strong>Tech&nbsp;Stack</strong></a> &nbsp;✦&nbsp;
+  <a href="#arbeitsweise"><strong>Arbeitsweise</strong></a>
+</p>
 
 ## Über mich
 
@@ -130,10 +131,15 @@ Hier findest du die Technologien und Werkzeuge, mit denen ich arbeite – übers
 | `04` **Prüfen** | Automatische Tests prüfen die Funktion. Ich vergleiche Screenshots und Messwerte. |
 | `05` **Verbessern** | Bei Fehlern lasse ich nachbessern und erneut testen. Geprüfte Stände sichere ich mit Git. |
 
-<div align="center">
+---
 
-**[Anton Deister](https://agutroil.github.io/)　·　[AGUTROIL](https://github.com/Agutroil)**
+<p align="center">
+  <strong>Anton Deister</strong> &nbsp;✦&nbsp; <strong>Agutroil</strong><br>
+  <code>Code. Linux. Magic.</code>
+</p>
 
-*Code. Linux. Magic.*
-
-</div>
+<p align="center">
+  <a href="https://agutroil.github.io/">Portfolio ↗</a> &nbsp;·&nbsp;
+  <a href="https://github.com/Agutroil">GitHub ↗</a> &nbsp;·&nbsp;
+  <a href="#profil">↑ Nach oben</a>
+</p>
