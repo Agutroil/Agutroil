@@ -15,13 +15,22 @@
 
 ## Über mich
 
-<p align="center"><picture><img width="150" src="https://agutroil.github.io/assets/anton-deister-profile.webp" alt="Porträtfoto von Anton Deister"></picture></p>
+<table>
+<tr>
+<td width="72%" valign="middle" align="left">
 
 Hallo! Ich bin **Anton Deister**, online bekannt als **Agutroil**.
 
 Ich entwickle Webanwendungen, mobile Apps und Spiele. Unter Linux schreibe ich Werkzeuge, die Builds und Tests automatisieren. Bei Multiplayer-Spielen beschäftige ich mich besonders mit der Synchronisation zwischen Client und Server.
 
 Ich begleite meine Projekte von der ersten Skizze bis zum Release. Besonders gern tüftle ich daran, wie Spiele auch auf älterer Hardware flüssig laufen.
+
+</td>
+<td width="28%" valign="middle" align="center">
+<picture><img width="190" src="https://agutroil.github.io/assets/anton-deister-profile.webp" alt="Porträtfoto von Anton Deister"></picture>
+</td>
+</tr>
+</table>
 
 ---
 
@@ -46,9 +55,9 @@ Ich begleite meine Projekte von der ersten Skizze bis zum Release. Besonders ger
 
 Mit **Faltora** entwickle ich ein kostenloses Content-Management-System für kleine Unternehmen, Selbstständige und Vereine. Mein Ziel ist es, professionelle Websites ohne Programmierkenntnisse erstellen, gestalten und pflegen zu können – auf dem eigenen Webhosting.
 
-### Gestaltung ohne komplizierte Technik
+<h3 align="center">Gestaltung ohne komplizierte Technik</h3>
 
-<table>
+<table align="center" width="100%">
 <tr>
 <td align="center" width="33%"><h2>20</h2>Branchenvorlagen</td>
 <td align="center" width="33%"><h2>20</h2>Farbstile</td>
@@ -56,14 +65,15 @@ Mit **Faltora** entwickle ich ein kostenloses Content-Management-System für kle
 </tr>
 </table>
 
-| Funktion | Im Prototyp |
-| --- | --- |
-| Branchenwahl | Passende Beispielinhalte als Ausgangspunkt |
-| Individuelles Design | Farben und Layout unabhängig auswählen |
-| Inhaltsverwaltung | Leistungen, Preise, Öffnungszeiten und Kontaktdaten bearbeiten |
-| Vorschau | Änderungen vor der Veröffentlichung ansehen |
+<table align="center" width="100%">
+<tr><th align="center">Funktion</th><th align="center">Im Prototyp</th></tr>
+<tr><td align="center">Branchenwahl</td><td align="center">Passende Beispielinhalte als Ausgangspunkt</td></tr>
+<tr><td align="center">Individuelles Design</td><td align="center">Farben und Layout unabhängig auswählen</td></tr>
+<tr><td align="center">Inhaltsverwaltung</td><td align="center">Leistungen, Preise, Öffnungszeiten und Kontaktdaten bearbeiten</td></tr>
+<tr><td align="center">Vorschau</td><td align="center">Änderungen vor der Veröffentlichung ansehen</td></tr>
+</table>
 
-### Meine Vision für Faltora
+<h3 align="center">Meine Vision für Faltora</h3>
 
 Ein einfaches, ressourcenschonendes CMS ohne kostenpflichtige Abonnements. Die eigene Website soll im Mittelpunkt stehen – nicht die Technik dahinter.
 
