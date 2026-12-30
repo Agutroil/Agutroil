@@ -7,8 +7,7 @@
 
 <p align="center">
   <a href="#über-mich"><strong>Über&nbsp;mich</strong></a> &nbsp;✦&nbsp;
-  <a href="#ki-im-entwicklungsprozess"><strong>KI&nbsp;im&nbsp;Einsatz</strong></a> &nbsp;✦&nbsp;
-  <a href="#technologien"><strong>Technologien</strong></a>
+  <a href="#mein-projekt--faltora"><strong>Mein&nbsp;Projekt</strong></a>
 </p>
 
 ## Über mich
@@ -35,90 +34,42 @@ Ich begleite meine Projekte von der ersten Skizze bis zum Release. Besonders ger
 </tr>
 </table>
 
-## KI im Entwicklungsprozess
+## Mein Projekt – Faltora
 
-Im Chat lege ich fest, was sich ändern soll und woran ich das Ergebnis erkenne. Buffy teilt die Arbeit in Sprints auf und übergibt die Aufgaben an den Coding-Agenten Freebuff. Er ändert den Code, startet Builds und Tests und meldet die Ergebnisse im Chat zurück.
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Agutroil/Faltora-Releases/main/assets/logo-hell.svg">
+    <img src="https://raw.githubusercontent.com/Agutroil/Faltora-Releases/main/assets/logo.svg" alt="Faltora" width="300">
+  </picture>
+</p>
 
-Wenn ich zum Beispiel eine Spielwelt erweitere, lasse ich dieselbe Strecke vor und nach der Änderung testen. Anhand von Screenshots und FPS-Messungen prüfe ich, wie sich neue Details auf die Darstellung und die Bildrate auswirken.
+<p align="center"><strong>Deine Website. Deine Freiheit. Kostenlos für alle.</strong></p>
 
-## Technologien
+Mit **Faltora** entwickle ich ein kostenloses Content-Management-System (CMS) für kleine Unternehmen, Selbstständige und Vereine. Mein Ziel ist es, professionelle Websites ohne Programmierkenntnisse erstellen, gestalten und pflegen zu können – auf dem eigenen Webhosting.
 
-Meine Werkzeuge und Technologien in zwölf Bereichen. Auf meiner Website kannst du [die Übersicht durchsuchen](https://agutroil.github.io/#technologien).
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Agutroil/Faltora-Releases/main/assets/faltora-website.webp" alt="Faltora – Konzeptillustration für Desktop und Smartphone" width="100%">
+</p>
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<h3><code>01</code>　Programmiersprachen & Webstandards</h3>
-<p align="left"><a name="tech-icons-1"><picture><img src="https://skillicons.dev/icons?i=cpp,ts,js,html,css,sass,php,py,bash&perline=9&theme=dark" alt="C++, TypeScript, JavaScript, HTML, CSS, Sass, PHP, Python und Bash"></picture></a></p>
-<p>C++, TypeScript, JavaScript, HTML5, CSS3, SCSS / Sass, PHP, SQL, Python, GDScript, Bash / Shell.</p>
-</td>
-<td width="50%" valign="top">
-<h3><code>02</code>　Frontend & Webentwicklung</h3>
-<p align="left"><a name="tech-icons-2"><picture><img src="https://skillicons.dev/icons?i=react,nextjs,angular,tailwind,vite,wordpress&perline=9&theme=dark" alt="React, Next.js, Angular, Tailwind CSS, Vite und WordPress"></picture></a></p>
-<p>React, Next.js 16, Angular, Tailwind CSS, Vite, Responsive Web Design, WordPress FSE, HTML5, CSS3, SCSS.</p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3><code>03</code>　Backend & Echtzeitkommunikation</h3>
-<p align="left"><a name="tech-icons-3"><picture><img src="https://skillicons.dev/icons?i=nodejs,django,redis,ts,js&perline=9&theme=dark" alt="Node.js, Django, Redis, TypeScript und JavaScript"></picture></a></p>
-<p>Node.js, Django, Django Channels, Redis, Auth.js v5, WebSockets, Push-Notifications, REST-Architekturen, Echtzeit-Multiplayer, Client-Server, serverseitige Verarbeitung.</p>
-</td>
-<td width="50%" valign="top">
-<h3><code>04</code>　Mobile Entwicklung</h3>
-<p align="left"><a name="tech-icons-4"><picture><img src="https://skillicons.dev/icons?i=androidstudio&perline=9&theme=dark" alt="Android Studio"></picture></a></p>
-<p>Android, Android Studio, Capacitor, Progressive Web Apps, PWA, Cross-Platform Apps.</p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3><code>05</code>　Game Development in 2D & 3D</h3>
-<p align="left"><a name="tech-icons-5"><picture><img src="https://skillicons.dev/icons?i=godot,unreal,cpp&perline=9&theme=dark" alt="Godot Engine, Unreal Engine und C++"></picture></a></p>
-<p>Phaser 3, Unreal Engine 5, Unreal Motion Graphics (UMG), Godot Engine 4.x, GDScript, C++, GL Compatibility Renderer, 2D- & 3D-Spiele, MMORPG-Architekturen, Multiplayer-Netzwerke, Dedicated Server, Savegames & Persistenz, NPC- & Gegner-KI, Quests & Inventare, Game-Asset-Pipelines.</p>
-</td>
-<td width="50%" valign="top">
-<h3><code>06</code>　Datenbanken & ORM</h3>
-<p align="left"><a name="tech-icons-6"><picture><img src="https://skillicons.dev/icons?i=mysql,prisma,redis&perline=9&theme=dark" alt="MySQL, Prisma ORM und Redis"></picture></a></p>
-<p>MySQL 8.0, Prisma ORM 7, PGlite, Redis (In-Memory-Datastore & Cache), SQL, relationale Datenbanken, Datenbankmigrationen, Datenmodellierung, Server-Persistenz.</p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3><code>07</code>　Testing, Qualitätssicherung & CI/CD</h3>
-<p align="left"><a name="tech-icons-7"><picture><img src="https://skillicons.dev/icons?i=vitest,githubactions&perline=9&theme=dark" alt="npm-Skripte, Lasttests, FPS-Messungen, Vitest und GitHub Actions"></picture></a></p>
-<p>TypeScript Compiler (tsc), ESLint, npm-Skripte, Lasttests, FPS-Messungen, Vitest, Playwright, Automatisierte Tests, Godot Smoke Tests, Regressionstests, Performance-Tests, CI/CD, GitHub Actions, Build- & Validierungsprozesse.</p>
-</td>
-<td width="50%" valign="top">
-<h3><code>08</code>　Server, Betriebssysteme & Infrastruktur</h3>
-<p align="left"><a name="tech-icons-8"><picture><img src="https://skillicons.dev/icons?i=debian,ubuntu,linux,windows&perline=9&theme=dark" alt="Debian, Ubuntu, Linux und Windows"></picture></a></p>
-<p>Debian 13, Ubuntu Server, Linux, Linux VPS, Dedicated Server, Windows 11, SSH, Ed25519 SSH, Serveradministration, Linux CLI, GitHub Pages, Deployment.</p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3><code>09</code>　Sicherheit & Authentifizierung</h3>
-<p align="left"><a name="tech-icons-9"><picture><img src="https://skillicons.dev/icons?i=linux,github&perline=9&theme=dark" alt="Linux und GitHub als Plattform- und Sicherheitsumfeld"></picture></a></p>
-<p>Ed25519, SSH Public-Key Auth, HMAC, HMAC/Ed25519 WORM-Audit-Chains, Auth.js v5, Sichere Authentifizierung, Audit-Logging, Integritätsprüfung, Kryptografische Signaturen.</p>
-</td>
-<td width="50%" valign="top">
-<h3><code>10</code>　Versionsverwaltung & Entwicklungsplattformen</h3>
-<p align="left"><a name="tech-icons-10"><picture><img src="https://skillicons.dev/icons?i=git,github,githubactions&perline=9&theme=dark" alt="Git, GitHub und GitHub Actions"></picture></a></p>
-<p>Git, GitHub, GitHub Actions, GitHub Pages, Pull Requests, Branching-Strategien, Code Reviews, Release-Management, Build-Management.</p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3><code>11</code>　Datenformate & Konfiguration</h3>
-<p align="left"><a name="tech-icons-11"><picture><img src="https://skillicons.dev/icons?i=md&perline=9&theme=dark" alt="Markdown"></picture></a></p>
-<p>JSON, YAML, Markdown, XML, Umgebungsvariablen, Konfigurationsdateien, Spieldaten, Datenbank-Exporte.</p>
-</td>
-<td width="50%" valign="top">
-<h3><code>12</code>　Entwicklungswerkzeuge & KI</h3>
-<p align="left"><a name="tech-icons-12"><picture><img src="https://skillicons.dev/icons?i=vscode,py&perline=9&theme=dark" alt="Visual Studio Code und Python"></picture></a></p>
-<p>ChatGPT, Buffy, Chat-Integration, KI-Agenten, Freebuff Code Agent, Codex CLI, LM Studio, Ollama, Visual Studio Code, Code-Editoren, AppImage, Flatpak.</p>
-</td>
-</tr>
-</table>
+### Was Faltora bietet
+
+| Bereich | Beschreibung |
+| --- | --- |
+| Branchenvorlagen | 20 Vorlagen mit passenden Beispielinhalten |
+| Individuelles Design | 20 Farbstile und drei Layouts |
+| Inhaltsverwaltung | Leistungen, Preise, Öffnungszeiten und Kontaktdaten bearbeiten |
+| Vorschau | Änderungen vor der Veröffentlichung ansehen |
+
+### Meine Vision
+
+Faltora soll einfach zu bedienen, ressourcenschonend und unabhängig von kostenpflichtigen Abonnements sein. Geplant sind Faltora Studio zur direkten visuellen Bearbeitung, eine Medienverwaltung, eine automatische Einrichtung und ein Update-System mit Sicherung und Wiederherstellung.
+
+> [!IMPORTANT]
+> **Aktuell in Entwicklung.** Es gibt noch keine öffentliche Version, keinen Installationsdownload und keinen festen Veröffentlichungstermin.
+
+<p align="center">
+  <a href="https://github.com/Agutroil/Faltora-Releases"><strong>Faltora – Projektinformationen &amp; zukünftige Releases ↗</strong></a>
+</p>
 
 ---
 
