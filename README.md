@@ -1,20 +1,21 @@
 <a name="profil"></a>
 <p align="center">
-  <a name="profil-banner"><picture><img src="./agutroil-banner.webp" width="100%" alt="Agutroil – Code, Linux &amp; Magic"></picture></a>
+  <picture><img src="./agutroil-banner.webp" width="100%" alt="Agutroil – Code, Linux &amp; Magic"></picture>
 </p>
 
-<p align="center"><strong>Softwareentwicklung · Linux · Web &amp; Apps · Game Development</strong></p>
-
+<h1 align="center">Anton Deister · Agutroil</h1>
+<p align="center">Softwareentwicklung · Linux · Web &amp; Apps · Game Development</p>
 <p align="center">
-  <a href="#über-mich"><strong>Über&nbsp;mich</strong></a> &nbsp;✦&nbsp;
-  <a href="#mein-projekt--faltora"><strong>Mein&nbsp;Projekt</strong></a>
+  <a href="#über-mich">Über mich</a> &nbsp;·&nbsp;
+  <a href="#mein-projekt">Mein Projekt</a> &nbsp;·&nbsp;
+  <a href="https://agutroil.github.io/">Portfolio ↗</a>
 </p>
+
+---
 
 ## Über mich
 
-<table>
-<tr>
-<td width="72%" valign="top">
+<p align="center"><picture><img width="150" src="https://agutroil.github.io/assets/anton-deister-profile.webp" alt="Porträtfoto von Anton Deister"></picture></p>
 
 Hallo! Ich bin **Anton Deister**, online bekannt als **Agutroil**.
 
@@ -22,64 +23,77 @@ Ich entwickle Webanwendungen, mobile Apps und Spiele. Unter Linux schreibe ich W
 
 Ich begleite meine Projekte von der ersten Skizze bis zum Release. Besonders gern tüftle ich daran, wie Spiele auch auf älterer Hardware flüssig laufen.
 
-</td>
-<td width="28%" align="center" valign="middle">
+---
 
-<a name="portraet"><picture><img width="190" src="https://agutroil.github.io/assets/anton-deister-profile.webp" alt="Porträtfoto von Anton Deister"></picture></a>
-
-**Anton Deister**<br>
-*Agutroil*
-
-</td>
-</tr>
-</table>
-
-## Mein Projekt – Faltora
+## Mein Projekt
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Agutroil/Faltora-Releases/main/assets/logo-hell.svg">
-    <img src="https://raw.githubusercontent.com/Agutroil/Faltora-Releases/main/assets/logo.svg" alt="Faltora" width="300">
+    <img src="https://raw.githubusercontent.com/Agutroil/Faltora-Releases/main/assets/logo.svg" alt="Faltora" width="280">
   </picture>
 </p>
 
-<p align="center"><strong>Deine Website. Deine Freiheit. Kostenlos für alle.</strong></p>
-
-Mit **Faltora** entwickle ich ein kostenloses Content-Management-System (CMS) für kleine Unternehmen, Selbstständige und Vereine. Mein Ziel ist es, professionelle Websites ohne Programmierkenntnisse erstellen, gestalten und pflegen zu können – auf dem eigenen Webhosting.
+<h3 align="center">Deine Website. Deine Freiheit.</h3>
+<p align="center"><strong>Kostenlos für alle.</strong></p>
+<p align="center">
+  CMS &nbsp;·&nbsp; Eigenes Webhosting &nbsp;·&nbsp; In Entwicklung
+</p>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Agutroil/Faltora-Releases/main/assets/faltora-website.webp" alt="Faltora – Konzeptillustration für Desktop und Smartphone" width="100%">
 </p>
 
-### Was Faltora bietet
+Mit **Faltora** entwickle ich ein kostenloses Content-Management-System für kleine Unternehmen, Selbstständige und Vereine. Mein Ziel ist es, professionelle Websites ohne Programmierkenntnisse erstellen, gestalten und pflegen zu können – auf dem eigenen Webhosting.
 
-| Bereich | Beschreibung |
+### Gestaltung ohne komplizierte Technik
+
+<table>
+<tr>
+<td align="center" width="33%"><h2>20</h2>Branchenvorlagen</td>
+<td align="center" width="33%"><h2>20</h2>Farbstile</td>
+<td align="center" width="33%"><h2>3</h2>Layouts</td>
+</tr>
+</table>
+
+| Funktion | Im Prototyp |
 | --- | --- |
-| Branchenvorlagen | 20 Vorlagen mit passenden Beispielinhalten |
-| Individuelles Design | 20 Farbstile und drei Layouts |
+| Branchenwahl | Passende Beispielinhalte als Ausgangspunkt |
+| Individuelles Design | Farben und Layout unabhängig auswählen |
 | Inhaltsverwaltung | Leistungen, Preise, Öffnungszeiten und Kontaktdaten bearbeiten |
 | Vorschau | Änderungen vor der Veröffentlichung ansehen |
 
-### Meine Vision
+### Meine Vision für Faltora
 
-Faltora soll einfach zu bedienen, ressourcenschonend und unabhängig von kostenpflichtigen Abonnements sein. Geplant sind Faltora Studio zur direkten visuellen Bearbeitung, eine Medienverwaltung, eine automatische Einrichtung und ein Update-System mit Sicherung und Wiederherstellung.
+Ein einfaches, ressourcenschonendes CMS ohne kostenpflichtige Abonnements. Die eigene Website soll im Mittelpunkt stehen – nicht die Technik dahinter.
 
-> [!IMPORTANT]
-> **Aktuell in Entwicklung.** Es gibt noch keine öffentliche Version, keinen Installationsdownload und keinen festen Veröffentlichungstermin.
+<details>
+<summary><strong>Geplante Funktionen entdecken</strong></summary>
+
+- **Faltora Studio:** direkte visuelle Bearbeitung der Website.
+- **Medienverwaltung:** eigene Logos und Fotos verwalten.
+- **Automatische Einrichtung:** geführte Einrichtung und Sicherheitsprüfungen.
+- **Update-System:** Aktualisierungen mit Sicherung und Wiederherstellung.
+
+<p align="center"><img src="https://raw.githubusercontent.com/Agutroil/Faltora-Releases/main/assets/faltora-updates.webp" alt="Konzept des geplanten Faltora Update-Systems" width="100%"></p>
+
+</details>
+
+> [!NOTE]
+> **Faltora befindet sich in aktiver Entwicklung.** Es gibt noch keine öffentliche Version, keinen Installationsdownload und keinen festen Veröffentlichungstermin.
 
 <p align="center">
-  <a href="https://github.com/Agutroil/Faltora-Releases"><strong>Faltora – Projektinformationen &amp; zukünftige Releases ↗</strong></a>
+  <a href="https://github.com/Agutroil/Faltora-Releases"><strong>Faltora entdecken – Projektinformationen &amp; zukünftige Releases ↗</strong></a>
 </p>
 
 ---
 
 <p align="center">
-  <strong>Anton Deister</strong> &nbsp;✦&nbsp; <strong>Agutroil</strong><br>
+  <strong>Anton Deister · Agutroil</strong><br>
   <code>Code. Linux. Magic.</code>
 </p>
-
 <p align="center">
-  <a href="https://agutroil.github.io/">Portfolio ↗</a> &nbsp;·&nbsp;
-  <a href="https://github.com/Agutroil">GitHub ↗</a> &nbsp;·&nbsp;
+  <a href="https://agutroil.github.io/">Portfolio</a> &nbsp;·&nbsp;
+  <a href="https://github.com/Agutroil/Faltora-Releases">Faltora</a> &nbsp;·&nbsp;
   <a href="#profil">↑ Nach oben</a>
 </p>
