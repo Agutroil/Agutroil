@@ -56,49 +56,70 @@ Ich begleite meine Projekte von der ersten Skizze bis zum Release. Besonders ger
 Mit **Faltora** entwickle ich ein kostenloses Content-Management-System für kleine Unternehmen, Selbstständige und Vereine. Mein Ziel ist es, professionelle Websites ohne Programmierkenntnisse erstellen, gestalten und pflegen zu können – auf dem eigenen Webhosting.
 
 <details>
-<summary><strong>Faltora Studio · 6 Screenshots aus dem Prototyp</strong></summary>
+<summary><strong>Faltora Studio 1.27.0 · 9 Screenshots</strong></summary>
 
-Am Beispiel von **Salon Morgenrot** siehst du, wie du die Startseite bearbeitest, Bilder einfügst und verschiedene Designs vergleichst. Klicke auf den Namen, um das Bild zu öffnen oder wieder zu schließen.
+Vom ersten Entwurf bis zur Terminanfrage – so sieht die Arbeit an der Website von **Salon Morgenrot** aus. Wähle einen Bildtitel zum Öffnen und Schließen.
 
 <details>
-<summary><strong>Dashboard</strong></summary>
+<summary>1 · Dashboard</summary>
 
-![Übersicht mit Sicherungsstatus, Entwürfen und Schnellzugriff](https://raw.githubusercontent.com/Agutroil/Faltora-Releases/main/assets/faltora-studio/01-dashboard.webp)
+![Übersicht mit Schnellzugriff, Entwürfen und Sicherungsstatus](https://raw.githubusercontent.com/Agutroil/Faltora-Releases/main/assets/faltora-studio/1.27.0/01-dashboard.webp)
 
 </details>
 
 <details>
-<summary><strong>Seiteneditor</strong></summary>
+<summary>2 · Seiteneditor</summary>
 
-![Ausgewählter Kopfbereich mit Werkzeugen zum Verschieben und Duplizieren](https://raw.githubusercontent.com/Agutroil/Faltora-Releases/main/assets/faltora-studio/02-editor.webp)
-
-</details>
-
-<details>
-<summary><strong>Live-Vorschau</strong></summary>
-
-![Textfelder neben der Vorschau der Salon-Startseite](https://raw.githubusercontent.com/Agutroil/Faltora-Releases/main/assets/faltora-studio/03-live-vorschau.webp)
+![Werkzeuge zum Verschieben und Duplizieren des Kopfbereichs](https://raw.githubusercontent.com/Agutroil/Faltora-Releases/main/assets/faltora-studio/1.27.0/02-editor.webp)
 
 </details>
 
 <details>
-<summary><strong>Medienverwaltung</strong></summary>
+<summary>3 · Live-Vorschau</summary>
 
-![Bild-Upload mit Fokuspunkt und Alternativtexten in zwei Sprachen](https://raw.githubusercontent.com/Agutroil/Faltora-Releases/main/assets/faltora-studio/04-medienverwaltung.webp)
-
-</details>
-
-<details>
-<summary><strong>Designauswahl</strong></summary>
-
-![Die Salonvorlagen Strähne, Urban Cut und Naturlicht im Vergleich](https://raw.githubusercontent.com/Agutroil/Faltora-Releases/main/assets/faltora-studio/05-designauswahl.webp)
+![Textfelder neben der Vorschau der Salon-Website](https://raw.githubusercontent.com/Agutroil/Faltora-Releases/main/assets/faltora-studio/1.27.0/03-live-vorschau.webp)
 
 </details>
 
 <details>
-<summary><strong>Module</strong></summary>
+<summary>4 · Medienverwaltung</summary>
 
-![Einstellungen und JSON-Export für Leistungen und Preise](https://raw.githubusercontent.com/Agutroil/Faltora-Releases/main/assets/faltora-studio/06-module.webp)
+![Bild-Upload mit Fokuspunkt und zweisprachigen Alternativtexten](https://raw.githubusercontent.com/Agutroil/Faltora-Releases/main/assets/faltora-studio/1.27.0/04-medienverwaltung.webp)
+
+</details>
+
+<details>
+<summary>5 · Designauswahl</summary>
+
+![Die Salonvorlagen Strähne, Urban Cut und Naturlicht im Vergleich](https://raw.githubusercontent.com/Agutroil/Faltora-Releases/main/assets/faltora-studio/1.27.0/05-designauswahl.webp)
+
+</details>
+
+<details>
+<summary>6 · Module</summary>
+
+![Konfiguration und Export von Leistungen und Preisen](https://raw.githubusercontent.com/Agutroil/Faltora-Releases/main/assets/faltora-studio/1.27.0/06-module.webp)
+
+</details>
+
+<details>
+<summary>7 · Startseite</summary>
+
+![Kontakt, Öffnungszeiten und Feiertage auf der Website von Salon Morgenrot](https://raw.githubusercontent.com/Agutroil/Faltora-Releases/main/assets/faltora-studio/1.27.0/07-startseite.webp)
+
+</details>
+
+<details>
+<summary>8 · Anfrage-Postfach</summary>
+
+![Terminanfrage mit Bearbeitungsstatus und interner Notiz](https://raw.githubusercontent.com/Agutroil/Faltora-Releases/main/assets/faltora-studio/1.27.0/08-anfrage-postfach.webp)
+
+</details>
+
+<details>
+<summary>9 · Versionsverlauf</summary>
+
+![Eine frühere Version als Entwurf wiederherstellen](https://raw.githubusercontent.com/Agutroil/Faltora-Releases/main/assets/faltora-studio/1.27.0/09-verlauf.webp)
 
 </details>
 
