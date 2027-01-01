@@ -4,14 +4,14 @@
 </p>
 
 <h1 align="center">Anton Deister · Agutroil</h1>
-<p align="center">Softwareentwicklung · Linux · Web &amp; Apps · Game Development</p>
-<p align="center">
-  <a href="#über-mich">Über mich</a>  · 
-  <a href="#mein-projekt">Mein Projekt</a>  · 
-  <a href="https://agutroil.github.io/">Portfolio ↗</a>
-</p>
+<p align="center"><strong>Softwareentwicklung · Linux · Web &amp; Apps · Game Development</strong></p>
 
----
+<p align="center">
+  <a href="#über-mich"><strong>Über mich</strong></a>  ✦
+  <a href="#faltora"><strong>Faltora 1.28.1</strong></a>  ✦
+  <a href="#screenshots"><strong>Screenshots</strong></a>  ✦
+  <a href="https://agutroil.github.io/"><strong>Portfolio ↗</strong></a>
+</p>
 
 ## Über mich
 
@@ -35,94 +35,160 @@ Mein Hauptprojekt ist [**Faltora**](https://github.com/Agutroil/Faltora-Releases
 
 ---
 
-## Mein Projekt
+## Faltora
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Agutroil/Faltora-Releases/main/assets/faltora-studio-banner.webp" alt="Faltora – der Website-Editor und die mobile Ansicht von Salon Morgenrot" width="100%">
-</p>
+<a name="faltora"></a>
+[Projekt auf Deutsch](https://agutroil.github.io/#faltora-studio) · [Project in English](https://agutroil.github.io/en/#faltora-studio) · [Faltora-Releases](https://github.com/Agutroil/Faltora-Releases)
 
 **Deine Website. Deine Freiheit.** Mit Faltora kannst du als Selbstständiger, im Verein oder im Unternehmen deine Website auf eigenem PHP-Webhosting pflegen. Das CMS soll kostenlos bleiben. Domain und Hosting wählst und bezahlst du selbst.
 
-**20** Branchenvorlagen · **20** Farbstile · **3** Layouts
+**Aktuelle Version: 1.28.1** · **60** Vorlagen · **20** Branchen · **20** Farbstile · **15** Designfamilien · **16** Module · **2** Sprachen
 
-<details>
-<summary>Konzeptillustration für Desktop und Smartphone</summary>
+### Ein Rundgang durch Salon Lotte
 
-![Beispiel für einen Blumenladen auf Desktop und Smartphone](https://raw.githubusercontent.com/Agutroil/Faltora-Releases/main/assets/faltora-website.webp)
-
-</details>
-
-### Ein Rundgang durch Salon Morgenrot
-
-An Neujahr ist der Salon geschlossen. Auf der Startseite erfahren Gäste, wann er wieder öffnet. Eine Terminanfrage für Freitag landet im Postfach. Das Team bestätigt den Termin, hinterlegt eine interne Notiz und markiert die Anfrage als erledigt.
+Gäste können auf der Startseite einen Termin anfragen. Das Team bearbeitet die Nachricht im Postfach, ändert den Status und kann eine interne Notiz hinterlegen.
 
 Im Studio kannst du Abschnitte verschieben, Bilder mit deutschen und englischen Alternativtexten versehen und verschiedene Designs vergleichen. Eine frühere Fassung lässt sich als Entwurf zurückholen, während die veröffentlichte Website unverändert bleibt.
 
+### Screenshots
+
+<a name="screenshots"></a>
 <details>
-<summary><strong>Faltora Studio 1.27.0 · 9 Screenshots</strong></summary>
-
-Wähle einen Bildtitel zum Öffnen und Schließen.
+<summary><strong>Faltora Studio 1.28.1 · 18 Screenshots (Deutsch 9, Englisch 9)</strong></summary>
 
 <details>
-<summary>1 · Dashboard</summary>
+<summary><strong>Deutsch · 9 Screenshots</strong></summary>
 
-![Übersicht mit Schnellzugriff, Entwürfen und Sicherungsstatus](https://raw.githubusercontent.com/Agutroil/Faltora-Releases/main/assets/faltora-studio/1.27.0/01-dashboard.webp)
+<details>
+<summary>1 · Dashboard · Faltora Studio 1.28.1</summary>
+
+![Dashboard: Schnellstart, letzte Sicherung, Entwürfe und Telefonnummer von Salon Lotte](https://agutroil.github.io/assets/faltora-studio/1.28.1/de/01-dashboard.webp)
 
 </details>
 
 <details>
-<summary>2 · Seiteneditor</summary>
+<summary>2 · Seiteneditor · Faltora Studio 1.28.1</summary>
 
-![Werkzeuge zum Verschieben und Duplizieren des Kopfbereichs](https://raw.githubusercontent.com/Agutroil/Faltora-Releases/main/assets/faltora-studio/1.27.0/02-editor.webp)
-
-</details>
-
-<details>
-<summary>3 · Live-Vorschau</summary>
-
-![Textfelder neben der Vorschau der Salon-Website](https://raw.githubusercontent.com/Agutroil/Faltora-Releases/main/assets/faltora-studio/1.27.0/03-live-vorschau.webp)
+![Seiteneditor: Werkzeuge zum Verschieben, Duplizieren und Ausblenden des Kopfbereichs](https://agutroil.github.io/assets/faltora-studio/1.28.1/de/02-editor.webp)
 
 </details>
 
 <details>
-<summary>4 · Medienverwaltung</summary>
+<summary>3 · Live-Vorschau · Faltora Studio 1.28.1</summary>
 
-![Bild-Upload mit Fokuspunkt und zweisprachigen Alternativtexten](https://raw.githubusercontent.com/Agutroil/Faltora-Releases/main/assets/faltora-studio/1.27.0/04-medienverwaltung.webp)
-
-</details>
-
-<details>
-<summary>5 · Designauswahl</summary>
-
-![Die Salonvorlagen Strähne, Urban Cut und Naturlicht im Vergleich](https://raw.githubusercontent.com/Agutroil/Faltora-Releases/main/assets/faltora-studio/1.27.0/05-designauswahl.webp)
+![Live-Vorschau: Firmenname und Überschrift neben der Live-Vorschau von Salon Lotte](https://agutroil.github.io/assets/faltora-studio/1.28.1/de/03-live-vorschau.webp)
 
 </details>
 
 <details>
-<summary>6 · Module</summary>
+<summary>4 · Medienverwaltung · Faltora Studio 1.28.1</summary>
 
-![Konfiguration und Export von Leistungen und Preisen](https://raw.githubusercontent.com/Agutroil/Faltora-Releases/main/assets/faltora-studio/1.27.0/06-module.webp)
-
-</details>
-
-<details>
-<summary>7 · Startseite</summary>
-
-![Kontakt, Öffnungszeiten und Feiertage auf der Website von Salon Morgenrot](https://raw.githubusercontent.com/Agutroil/Faltora-Releases/main/assets/faltora-studio/1.27.0/07-startseite.webp)
+![Medienverwaltung: Bild mit zweisprachigem Alternativtext, Fokuspunkt und Zuschnitt](https://agutroil.github.io/assets/faltora-studio/1.28.1/de/04-medienverwaltung.webp)
 
 </details>
 
 <details>
-<summary>8 · Anfrage-Postfach</summary>
+<summary>5 · Designauswahl · Faltora Studio 1.28.1</summary>
 
-![Terminanfrage mit Bearbeitungsstatus und interner Notiz](https://raw.githubusercontent.com/Agutroil/Faltora-Releases/main/assets/faltora-studio/1.27.0/08-anfrage-postfach.webp)
+![Designauswahl: Auswahl von Layout, Farbwelt und Sprache für Salon Lotte](https://agutroil.github.io/assets/faltora-studio/1.28.1/de/05-designauswahl.webp)
 
 </details>
 
 <details>
-<summary>9 · Versionsverlauf</summary>
+<summary>6 · Module · Faltora Studio 1.28.1</summary>
 
-![Eine frühere Version als Entwurf wiederherstellen](https://raw.githubusercontent.com/Agutroil/Faltora-Releases/main/assets/faltora-studio/1.27.0/09-verlauf.webp)
+![Module: 16 aktive Module und Einstellungen für Leistungen und Preise](https://agutroil.github.io/assets/faltora-studio/1.28.1/de/06-module.webp)
+
+</details>
+
+<details>
+<summary>7 · Startseite · Faltora Studio 1.28.1</summary>
+
+![Startseite: Startseite von Salon Lotte mit Titelbild und der Schaltfläche „Termin anfragen“](https://agutroil.github.io/assets/faltora-studio/1.28.1/de/07-startseite.webp)
+
+</details>
+
+<details>
+<summary>8 · Anfrage-Postfach · Faltora Studio 1.28.1</summary>
+
+![Anfrage-Postfach: Terminanfrage mit Statusfeld und Platz für eine interne Notiz](https://agutroil.github.io/assets/faltora-studio/1.28.1/de/08-anfrage-postfach.webp)
+
+</details>
+
+<details>
+<summary>9 · Versionsverlauf · Faltora Studio 1.28.1</summary>
+
+![Versionsverlauf: Veröffentlichte Änderungen der Telefonnummer im Versionsverlauf](https://agutroil.github.io/assets/faltora-studio/1.28.1/de/09-verlauf.webp)
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>English · 9 screenshots</strong></summary>
+
+<details>
+<summary>1 · Dashboard · Faltora Studio 1.28.1</summary>
+
+![Dashboard: quick start, last backup, drafts and phone number for Salon Lotte](https://agutroil.github.io/assets/faltora-studio/1.28.1/en/01-dashboard.webp)
+
+</details>
+
+<details>
+<summary>2 · Page editor · Faltora Studio 1.28.1</summary>
+
+![Page editor: controls to move, duplicate or hide the hero section](https://agutroil.github.io/assets/faltora-studio/1.28.1/en/02-editor.webp)
+
+</details>
+
+<details>
+<summary>3 · Live preview · Faltora Studio 1.28.1</summary>
+
+![Live preview: company name and headline beside the live preview of Salon Lotte](https://agutroil.github.io/assets/faltora-studio/1.28.1/en/03-live-vorschau.webp)
+
+</details>
+
+<details>
+<summary>4 · Media library · Faltora Studio 1.28.1</summary>
+
+![Media library: image with bilingual alt text, focal point and crop settings](https://agutroil.github.io/assets/faltora-studio/1.28.1/en/04-medienverwaltung.webp)
+
+</details>
+
+<details>
+<summary>5 · Design selection · Faltora Studio 1.28.1</summary>
+
+![Design selection: layout, colour palette and language selection for Salon Lotte](https://agutroil.github.io/assets/faltora-studio/1.28.1/en/05-designauswahl.webp)
+
+</details>
+
+<details>
+<summary>6 · Modules · Faltora Studio 1.28.1</summary>
+
+![Modules: 16 active modules and settings for services and prices](https://agutroil.github.io/assets/faltora-studio/1.28.1/en/06-module.webp)
+
+</details>
+
+<details>
+<summary>7 · Homepage · Faltora Studio 1.28.1</summary>
+
+![Homepage: Salon Lotte homepage with a hero image and a Request an appointment button](https://agutroil.github.io/assets/faltora-studio/1.28.1/en/07-startseite.webp)
+
+</details>
+
+<details>
+<summary>8 · Request inbox · Faltora Studio 1.28.1</summary>
+
+![Request inbox: appointment request with status and a field for an internal note](https://agutroil.github.io/assets/faltora-studio/1.28.1/en/08-anfrage-postfach.webp)
+
+</details>
+
+<details>
+<summary>9 · Revision history · Faltora Studio 1.28.1</summary>
+
+![Revision history: published phone number changes in the revision history](https://agutroil.github.io/assets/faltora-studio/1.28.1/en/09-verlauf.webp)
+
+</details>
 
 </details>
 
@@ -134,25 +200,24 @@ Wähle einen Bildtitel zum Öffnen und Schließen.
 - **Editor und Medien** – Ich arbeite an der Bearbeitung auf dem Smartphone und am Zuschneiden von Fotos und Logos.
 - **Updates** – Vor einer Aktualisierung soll Faltora die Website sichern und bei Bedarf den vorherigen Stand wiederherstellen.
 
-<details>
-<summary>Entwurf für den Update-Ablauf ansehen</summary>
+> **Entwicklungsstand 1.28.1** · Der Prototyp ist noch nicht öffentlich verfügbar. Es gibt noch keinen Download und keinen festen Veröffentlichungstermin.
 
-![Sicherung, Aktualisierung und Wiederherstellung](https://raw.githubusercontent.com/Agutroil/Faltora-Releases/main/assets/faltora-updates.webp)
+[Projektinformationen und künftige Releases ↗](https://github.com/Agutroil/Faltora-Releases) · [Neuigkeiten auf dem Portfolio](https://agutroil.github.io/neuigkeiten/) · [News in English](https://agutroil.github.io/en/news/)
 
-</details>
+## KI im Entwicklungsprozess
 
-> **Entwicklungsstand 1.27.0** · Der Prototyp ist noch nicht öffentlich verfügbar. Es gibt noch keinen Download und keinen festen Veröffentlichungstermin.
+Im Chat lege ich fest, was sich ändern soll und woran ich das Ergebnis erkenne. Buffy teilt die Arbeit in Sprints auf und übergibt die Aufgaben an den Coding-Agenten Freebuff. Er ändert den Code, startet Builds und Tests und meldet die Ergebnisse im Chat zurück.
 
-[Projektinformationen und künftige Releases ↗](https://github.com/Agutroil/Faltora-Releases)
+Wenn ich zum Beispiel eine Spielwelt erweitere, lasse ich dieselbe Strecke vor und nach der Änderung testen. Anhand von Screenshots und FPS-Messungen prüfe ich, wie sich neue Details auf die Darstellung und die Bildrate auswirken.
 
 ---
 
 <p align="center">
-  <strong>Anton Deister · Agutroil</strong><br>
+  <strong>Anton Deister</strong>  ✦  <strong>Agutroil</strong><br>
   <code>Code. Linux. Magic.</code>
 </p>
+
 <p align="center">
-  <a href="https://agutroil.github.io/">Portfolio</a>  · 
-  <a href="https://github.com/Agutroil/Faltora-Releases">Faltora</a>  · 
-  <a href="#profil">↑ Nach oben</a>
+  <a href="https://agutroil.github.io/">Portfolio ↗</a>  ·
+  <a href="https://github.com/Agutroil">GitHub ↗</a>
 </p>
