@@ -1,6 +1,6 @@
 <a name="profil"></a>
 <p align="center">
-  <picture><img src="./agutroil-banner.webp" width="100%" alt="Agutroil – Code, Linux &amp; Magic"></picture>
+  <picture><img src="./Agutroil-Clouds.webp" width="100%" alt="Agutroil – Code, Linux and Magic"></picture>
 </p>
 
 <h1 align="center">Anton Deister · Agutroil</h1>
