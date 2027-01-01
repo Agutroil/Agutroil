@@ -55,6 +55,37 @@ Ich begleite meine Projekte von der ersten Skizze bis zum Release. Besonders ger
 
 Mit **Faltora** entwickle ich ein kostenloses Content-Management-System für kleine Unternehmen, Selbstständige und Vereine. Mein Ziel ist es, professionelle Websites ohne Programmierkenntnisse erstellen, gestalten und pflegen zu können – auf dem eigenen Webhosting.
 
+<details>
+<summary><strong>Faltora Studio · 6 Screenshots aus dem Prototyp</strong></summary>
+
+Am Beispiel von **Salon Morgenrot** siehst du, wie du die Startseite bearbeitest, Bilder einfügst und verschiedene Designs vergleichst. Klicke auf ein Bild für die volle Auflösung.
+
+**Dashboard**
+
+[![Übersicht mit Sicherungsstatus, Entwürfen und Schnellzugriff](https://raw.githubusercontent.com/Agutroil/Faltora-Releases/main/assets/faltora-studio/01-dashboard.webp)](https://raw.githubusercontent.com/Agutroil/Faltora-Releases/main/assets/faltora-studio/01-dashboard.webp)
+
+**Seiteneditor**
+
+[![Ausgewählter Kopfbereich mit Werkzeugen zum Verschieben und Duplizieren](https://raw.githubusercontent.com/Agutroil/Faltora-Releases/main/assets/faltora-studio/02-editor.webp)](https://raw.githubusercontent.com/Agutroil/Faltora-Releases/main/assets/faltora-studio/02-editor.webp)
+
+**Live-Vorschau**
+
+[![Textfelder neben der Vorschau der Salon-Startseite](https://raw.githubusercontent.com/Agutroil/Faltora-Releases/main/assets/faltora-studio/03-live-vorschau.webp)](https://raw.githubusercontent.com/Agutroil/Faltora-Releases/main/assets/faltora-studio/03-live-vorschau.webp)
+
+**Medienverwaltung**
+
+[![Bild-Upload mit Fokuspunkt und Alternativtexten in zwei Sprachen](https://raw.githubusercontent.com/Agutroil/Faltora-Releases/main/assets/faltora-studio/04-medienverwaltung.webp)](https://raw.githubusercontent.com/Agutroil/Faltora-Releases/main/assets/faltora-studio/04-medienverwaltung.webp)
+
+**Designauswahl**
+
+[![Die Salonvorlagen Strähne, Urban Cut und Naturlicht im Vergleich](https://raw.githubusercontent.com/Agutroil/Faltora-Releases/main/assets/faltora-studio/05-designauswahl.webp)](https://raw.githubusercontent.com/Agutroil/Faltora-Releases/main/assets/faltora-studio/05-designauswahl.webp)
+
+**Module**
+
+[![Einstellungen und JSON-Export für Leistungen und Preise](https://raw.githubusercontent.com/Agutroil/Faltora-Releases/main/assets/faltora-studio/06-module.webp)](https://raw.githubusercontent.com/Agutroil/Faltora-Releases/main/assets/faltora-studio/06-module.webp)
+
+</details>
+
 <h3 align="center">Gestaltung ohne komplizierte Technik</h3>
 
 <table align="center" width="100%">
