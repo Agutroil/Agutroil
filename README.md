@@ -6,8 +6,8 @@
 <h1 align="center">Anton Deister · Agutroil</h1>
 <p align="center">Softwareentwicklung · Linux · Web &amp; Apps · Game Development</p>
 <p align="center">
-  <a href="#über-mich">Über mich</a> &nbsp;·&nbsp;
-  <a href="#mein-projekt">Mein Projekt</a> &nbsp;·&nbsp;
+  <a href="#über-mich">Über mich</a>  · 
+  <a href="#mein-projekt">Mein Projekt</a>  · 
   <a href="https://agutroil.github.io/">Portfolio ↗</a>
 </p>
 
@@ -15,9 +15,8 @@
 
 ## Über mich
 
-<table>
-<tr>
-<td width="72%" valign="middle" align="left">
+<a name="portraet"></a>
+<img align="right" width="23%" src="https://agutroil.github.io/assets/anton-deister-profile.webp" alt="Porträtfoto von Anton Deister">
 
 Hallo! Ich bin **Anton Deister**, online bekannt als **Agutroil**.
 
@@ -25,12 +24,7 @@ Ich entwickle Webanwendungen, mobile Apps und Spiele. Unter Linux schreibe ich W
 
 Ich begleite meine Projekte von der ersten Skizze bis zum Release. Besonders gern tüftle ich daran, wie Spiele auch auf älterer Hardware flüssig laufen.
 
-</td>
-<td width="28%" valign="middle" align="center">
-<picture><img width="190" src="https://agutroil.github.io/assets/anton-deister-profile.webp" alt="Porträtfoto von Anton Deister"></picture>
-</td>
-</tr>
-</table>
+<br clear="all">
 
 ---
 
@@ -42,9 +36,7 @@ Ich begleite meine Projekte von der ersten Skizze bis zum Release. Besonders ger
 
 **Deine Website. Deine Freiheit.** Mit Faltora kannst du als Selbstständiger, im Verein oder im Unternehmen deine Website auf eigenem PHP-Webhosting pflegen. Das CMS soll kostenlos bleiben. Domain und Hosting wählst und bezahlst du selbst.
 
-| Branchenvorlagen | Farbstile | Layouts |
-| :---: | :---: | :---: |
-| **20** | **20** | **3** |
+**20** Branchenvorlagen · **20** Farbstile · **3** Layouts
 
 <details>
 <summary>Konzeptillustration für Desktop und Smartphone</summary>
@@ -153,7 +145,7 @@ Wähle einen Bildtitel zum Öffnen und Schließen.
   <code>Code. Linux. Magic.</code>
 </p>
 <p align="center">
-  <a href="https://agutroil.github.io/">Portfolio</a> &nbsp;·&nbsp;
-  <a href="https://github.com/Agutroil/Faltora-Releases">Faltora</a> &nbsp;·&nbsp;
+  <a href="https://agutroil.github.io/">Portfolio</a>  · 
+  <a href="https://github.com/Agutroil/Faltora-Releases">Faltora</a>  · 
   <a href="#profil">↑ Nach oben</a>
 </p>
