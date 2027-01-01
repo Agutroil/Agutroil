@@ -43,22 +43,29 @@ Ich begleite meine Projekte von der ersten Skizze bis zum Release. Besonders ger
   </picture>
 </p>
 
-<h3 align="center">Deine Website. Deine Freiheit.</h3>
-<p align="center"><strong>Kostenlos für alle.</strong></p>
-<p align="center">
-  CMS &nbsp;·&nbsp; Eigenes Webhosting &nbsp;·&nbsp; In Entwicklung
-</p>
+**Deine Website. Deine Freiheit.** Mit Faltora kannst du als Selbstständiger, im Verein oder im Unternehmen deine Website auf eigenem PHP-Webhosting pflegen. Das CMS soll kostenlos bleiben. Domain und Hosting wählst und bezahlst du selbst.
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Agutroil/Faltora-Releases/main/assets/faltora-website.webp" alt="Faltora – Konzeptillustration für Desktop und Smartphone" width="100%">
-</p>
+| Branchenvorlagen | Farbstile | Layouts |
+| :---: | :---: | :---: |
+| **20** | **20** | **3** |
 
-Mit **Faltora** entwickle ich ein kostenloses Content-Management-System für kleine Unternehmen, Selbstständige und Vereine. Mein Ziel ist es, professionelle Websites ohne Programmierkenntnisse erstellen, gestalten und pflegen zu können – auf dem eigenen Webhosting.
+<details>
+<summary>Konzeptillustration für Desktop und Smartphone</summary>
+
+![Beispiel für einen Blumenladen auf Desktop und Smartphone](https://raw.githubusercontent.com/Agutroil/Faltora-Releases/main/assets/faltora-website.webp)
+
+</details>
+
+### Ein Rundgang durch Salon Morgenrot
+
+An Neujahr ist der Salon geschlossen. Auf der Startseite erfahren Gäste, wann er wieder öffnet. Eine Terminanfrage für Freitag landet im Postfach. Das Team bestätigt den Termin, hinterlegt eine interne Notiz und markiert die Anfrage als erledigt.
+
+Im Studio kannst du Abschnitte verschieben, Bilder mit deutschen und englischen Alternativtexten versehen und verschiedene Designs vergleichen. Eine frühere Fassung lässt sich als Entwurf zurückholen, während die veröffentlichte Website unverändert bleibt.
 
 <details>
 <summary><strong>Faltora Studio 1.27.0 · 9 Screenshots</strong></summary>
 
-Vom ersten Entwurf bis zur Terminanfrage – so sieht die Arbeit an der Website von **Salon Morgenrot** aus. Wähle einen Bildtitel zum Öffnen und Schließen.
+Wähle einen Bildtitel zum Öffnen und Schließen.
 
 <details>
 <summary>1 · Dashboard</summary>
@@ -125,46 +132,22 @@ Vom ersten Entwurf bis zur Terminanfrage – so sieht die Arbeit an der Website 
 
 </details>
 
-<h3 align="center">Gestaltung ohne komplizierte Technik</h3>
+### Was kommt als Nächstes?
 
-<table align="center" width="100%">
-<tr>
-<td align="center" width="33%"><h2>20</h2>Branchenvorlagen</td>
-<td align="center" width="33%"><h2>20</h2>Farbstile</td>
-<td align="center" width="33%"><h2>3</h2>Layouts</td>
-</tr>
-</table>
-
-<table align="center" width="100%">
-<tr><th align="center">Funktion</th><th align="center">Im Prototyp</th></tr>
-<tr><td align="center">Branchenwahl</td><td align="center">Passende Beispielinhalte als Ausgangspunkt</td></tr>
-<tr><td align="center">Individuelles Design</td><td align="center">Farben und Layout unabhängig auswählen</td></tr>
-<tr><td align="center">Inhaltsverwaltung</td><td align="center">Leistungen, Preise, Öffnungszeiten und Kontaktdaten bearbeiten</td></tr>
-<tr><td align="center">Vorschau</td><td align="center">Änderungen vor der Veröffentlichung ansehen</td></tr>
-</table>
-
-<h3 align="center">Meine Vision für Faltora</h3>
-
-Ein einfaches, ressourcenschonendes CMS ohne kostenpflichtige Abonnements. Die eigene Website soll im Mittelpunkt stehen – nicht die Technik dahinter.
+- **Einrichtung** – Ein Assistent soll das PHP-Webhosting prüfen und durch die Einrichtung führen.
+- **Editor und Medien** – Ich arbeite an der Bearbeitung auf dem Smartphone und am Zuschneiden von Fotos und Logos.
+- **Updates** – Vor einer Aktualisierung soll Faltora die Website sichern und bei Bedarf den vorherigen Stand wiederherstellen.
 
 <details>
-<summary><strong>Geplante Funktionen entdecken</strong></summary>
+<summary>Entwurf für den Update-Ablauf ansehen</summary>
 
-- **Faltora Studio:** direkte visuelle Bearbeitung der Website.
-- **Medienverwaltung:** eigene Logos und Fotos verwalten.
-- **Automatische Einrichtung:** geführte Einrichtung und Sicherheitsprüfungen.
-- **Update-System:** Aktualisierungen mit Sicherung und Wiederherstellung.
-
-<p align="center"><img src="https://raw.githubusercontent.com/Agutroil/Faltora-Releases/main/assets/faltora-updates.webp" alt="Konzept des geplanten Faltora Update-Systems" width="100%"></p>
+![Sicherung, Aktualisierung und Wiederherstellung](https://raw.githubusercontent.com/Agutroil/Faltora-Releases/main/assets/faltora-updates.webp)
 
 </details>
 
-> [!NOTE]
-> **Faltora befindet sich in aktiver Entwicklung.** Es gibt noch keine öffentliche Version, keinen Installationsdownload und keinen festen Veröffentlichungstermin.
+> **Entwicklungsstand 1.27.0** · Der Prototyp ist noch nicht öffentlich verfügbar. Es gibt noch keinen Download und keinen festen Veröffentlichungstermin.
 
-<p align="center">
-  <a href="https://github.com/Agutroil/Faltora-Releases"><strong>Faltora entdecken – Projektinformationen &amp; zukünftige Releases ↗</strong></a>
-</p>
+[Projektinformationen und künftige Releases ↗](https://github.com/Agutroil/Faltora-Releases)
 
 ---
 
